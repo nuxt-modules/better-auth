@@ -258,6 +258,18 @@ minimumReleaseAgeExclude:
   - '@vue/server-renderer@3.5.46'
   - '@vue/shared@3.5.46'
   - vue@3.5.46
+
+  # Allow the Vue 3.5.47 dev dependency update.
+  - '@vue/compiler-core@3.5.47'
+  - '@vue/compiler-dom@3.5.47'
+  - '@vue/compiler-sfc@3.5.47'
+  - '@vue/compiler-ssr@3.5.47'
+  - '@vue/reactivity@3.5.47'
+  - '@vue/runtime-core@3.5.47'
+  - '@vue/runtime-dom@3.5.47'
+  - '@vue/server-renderer@3.5.47'
+  - '@vue/shared@3.5.47'
+  - vue@3.5.47
   # Allow the Playwright 1.65.0 and Postgres 4.1.0 dev dependency updates.
   - playwright-core@1.65.0
   - postgres@4.1.0
