@@ -17,6 +17,7 @@ export default defineServerAuth(() => ({
         type: 'string',
         required: false,
       },
+      tenantCode: { type: 'string', required: true },
     },
   },
 }))
