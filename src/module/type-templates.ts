@@ -104,11 +104,31 @@ declare module '@nuxtjs/better-auth/config' {
   }, { nuxt: true, nitro: true, node: true, shared: true })
 
   addTypeTemplate({
+    filename: 'types/nuxt-better-auth-sign-up.d.ts',
+    getContents: () => `
+import type { BetterAuthOptions } from 'better-auth'
+import type { InferFieldsInputClient } from 'better-auth/db'
+import type createServerAuth from '${serverConfigPath}'
+
+type _UserFields = NonNullable<NonNullable<BetterAuthOptions['user']>['additionalFields']>
+type _RawConfig = ReturnType<typeof createServerAuth>
+export type UserAdditionalFieldsInput = _RawConfig extends { user: { additionalFields: infer F extends _UserFields } }
+  ? InferFieldsInputClient<F>
+  : {}
+
+declare module '#nuxt-better-auth' {
+  interface AuthUserSignUpFields extends UserAdditionalFieldsInput {}
+}
+`,
+  }, { nuxt: true, nitro: true, node: true, shared: true })
+
+  addTypeTemplate({
     filename: 'types/nuxt-better-auth-infer.d.ts',
     getContents: () => `
 import type { BetterAuthOptions, BetterAuthPlugin, InferPluginTypes, UnionToIntersection } from 'better-auth'
 import type { InferFieldsInputClient, InferFieldsOutput } from 'better-auth/db'
 import type createServerAuth from '${serverConfigPath}'
+import type { UserAdditionalFieldsInput } from './nuxt-better-auth-sign-up'
 
 type _RawConfig = ReturnType<typeof createServerAuth>
 type _RawPlugins = _RawConfig extends { plugins: infer P } ? P : _RawConfig extends { plugins?: infer P } ? P : []
@@ -137,11 +157,7 @@ type _InferUserInputFromPlugins<P> = P extends readonly (infer Plugin)[]
   ? UnionToIntersection<Plugin extends { schema: { user: { fields: infer F extends _UserFields } } } ? InferFieldsInputClient<F> : {}>
   : {}
 
-type _UserInputFallback = Partial<_InferUserInputFromPlugins<_RawPlugins> & (
-  _RawConfig extends { user: { additionalFields: infer F extends _UserFields } }
-    ? InferFieldsInputClient<F>
-    : {}
-)>
+type _UserInputFallback = Partial<_InferUserInputFromPlugins<_RawPlugins> & UserAdditionalFieldsInput>
 
 type _UserFallback = _InferModelFieldsFromPlugins<_RawPlugins, 'user'> & _InferModelFieldsFromOptions<_RawConfig, 'user'>
 type _SessionFallback = _InferModelFieldsFromPlugins<_RawPlugins, 'session'> & _InferModelFieldsFromOptions<_RawConfig, 'session'>
@@ -414,6 +430,7 @@ declare module '#nuxt-better-auth' {
   }
 
   export interface AuthSocialProviderRegistry {}
+  export interface AuthUserSignUpFields {}
   export type AuthSocialProviderId = AuthSocialProviderRegistry extends { ids: infer T } ? Extract<T, string> : string
 ${clientOnlyAuthApiTypes}
 

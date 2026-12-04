@@ -26,6 +26,7 @@ const user: AuthUser = {
   banReason: null,
   banExpires: null,
   internalCode: 'x',
+  tenantCode: 't',
   foo: 'bar',
 }
 
