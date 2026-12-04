@@ -162,7 +162,11 @@ import type createServerAuth from '${serverConfigPath}'
 
 type _RawConfig = ReturnType<typeof createServerAuth>
 type _RawSocialProviders = _RawConfig extends { socialProviders: infer S } ? S : _RawConfig extends { socialProviders?: infer S } ? S : {}
-type _SocialProviderIds = Extract<keyof NonNullable<_RawSocialProviders>, string>
+type _RawPlugins = _RawConfig extends { plugins: infer P } ? P : _RawConfig extends { plugins?: infer P } ? P : []
+type _GenericOAuthProviderIds = NonNullable<_RawPlugins> extends readonly (infer Plugin)[]
+  ? Plugin extends { id: 'generic-oauth', options: { config: readonly { providerId: infer ID }[] } } ? ID : never
+  : never
+type _SocialProviderIds = Extract<keyof NonNullable<_RawSocialProviders> | _GenericOAuthProviderIds, string>
 
 declare module '#nuxt-better-auth' {
   interface AuthSocialProviderRegistry {
