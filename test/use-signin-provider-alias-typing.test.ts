@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest'
 const fixtureDir = fileURLToPath(new URL('./cases/signin-provider-alias-type-inference', import.meta.url))
 
 describe('useSignIn social provider typing', () => {
-  it('infers social provider ids from configured socialProviders keys', () => {
+  it('infers social provider ids from socialProviders keys and genericOAuth provider ids', () => {
     const prepare = spawnSync('npx', ['nuxi', 'prepare'], {
       cwd: fixtureDir,
       encoding: 'utf8',
