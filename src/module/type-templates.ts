@@ -137,11 +137,11 @@ type _InferUserInputFromPlugins<P> = P extends readonly (infer Plugin)[]
   ? UnionToIntersection<Plugin extends { schema: { user: { fields: infer F extends _UserFields } } } ? InferFieldsInputClient<F> : {}>
   : {}
 
-type _UserInputFallback = Partial<_InferUserInputFromPlugins<_RawPlugins> & (
-  _RawConfig extends { user: { additionalFields: infer F extends _UserFields } }
-    ? InferFieldsInputClient<F>
-    : {}
-)>
+type _UserAdditionalFieldsInput = _RawConfig extends { user: { additionalFields: infer F extends _UserFields } }
+  ? InferFieldsInputClient<F>
+  : {}
+
+type _UserInputFallback = Partial<_InferUserInputFromPlugins<_RawPlugins> & _UserAdditionalFieldsInput>
 
 type _UserFallback = _InferModelFieldsFromPlugins<_RawPlugins, 'user'> & _InferModelFieldsFromOptions<_RawConfig, 'user'>
 type _SessionFallback = _InferModelFieldsFromPlugins<_RawPlugins, 'session'> & _InferModelFieldsFromOptions<_RawConfig, 'session'>
@@ -150,6 +150,7 @@ declare module '#nuxt-better-auth' {
   interface AuthUser extends _UserFallback {}
   interface AuthUserUpdateInput extends _UserInputFallback {}
   interface AuthSession extends _SessionFallback {}
+  interface AuthUserSignUpFields extends _UserAdditionalFieldsInput {}
   type PluginTypes = InferPluginTypes<_Config>
 }
 `,
@@ -410,6 +411,7 @@ declare module '#nuxt-better-auth' {
   }
 
   export interface AuthSocialProviderRegistry {}
+  export interface AuthUserSignUpFields {}
   export type AuthSocialProviderId = AuthSocialProviderRegistry extends { ids: infer T } ? Extract<T, string> : string
 ${clientOnlyAuthApiTypes}
 
