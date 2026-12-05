@@ -40,6 +40,9 @@ export interface ServerAuthContext {
 // Extended by generated types from configured socialProviders keys.
 export interface AuthSocialProviderRegistry {}
 
+// Extended by generated types with input-enabled user.additionalFields from the server config.
+export interface AuthUserSignUpFields {}
+
 // Writable fields; generated types add input-enabled configured fields.
 export interface AuthUserUpdateInput {
   name?: string

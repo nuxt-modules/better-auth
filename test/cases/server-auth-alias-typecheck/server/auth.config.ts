@@ -8,6 +8,13 @@ export default defineServerAuth(({ db: _db }) => {
     emailAndPassword: {
       enabled: true,
     },
+    user: {
+      additionalFields: {
+        tenantCode: { type: 'string', required: true },
+        internalCode: { type: 'string', required: false },
+        readOnlyCode: { type: 'string', input: false },
+      },
+    },
     databaseHooks: {
       session: {
         create: {
