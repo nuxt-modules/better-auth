@@ -427,8 +427,8 @@ importers:
         specifier: ^0.4.10
         version: 0.4.10(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.159.0)(rolldown@1.5.0)(unplugin@3.7.0(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(vue@3.5.47(typescript@7.0.2))
       resend:
-        specifier: 6.43.2
-        version: 6.43.2
+        specifier: 6.44.0
+        version: 6.44.0
     devDependencies:
       '@libsql/client':
         specifier: ^0.18.0
@@ -8967,8 +8967,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  resend@6.43.2:
-    resolution: {integrity: sha512-6p5d378EKr3oe2dmtwszFv0kWp3+dOlN61ztcxkdPyTF60h/AQ29k3HE4goSdzhgZjtsf9915UvpWaPHPOrNLQ==}
+  resend@6.44.0:
+    resolution: {integrity: sha512-BktG4tggvUf2EL+A2xGJNOsuKz2+Y/NRV1ZlRGnAnK8Wjtdw9A9+pQVcEUWjWIiMhy1pu402fgC4PIO1VkfwLQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -22687,7 +22687,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  resend@6.43.2:
+  resend@6.44.0:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
