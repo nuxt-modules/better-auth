@@ -302,6 +302,9 @@ importers:
       happy-dom:
         specifier: ^21.0.4
         version: 21.0.4
+      harfbuzzjs:
+        specifier: 0.10.0
+        version: 0.10.0
       nitropack:
         specifier: 2.14.0
         version: 2.14.0(@libsql/client@0.18.0)(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(acorn@8.19.0)(bare-buffer@3.7.3)(better-sqlite3@13.2.0)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261208.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(oxc-parser@0.160.0)(rolldown@1.5.0)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.0)
@@ -7327,6 +7330,9 @@ packages:
 
   has-property-descriptors@1.0.2:
     resolution: {integrity: sha512-55JNKuIW+vq4Ke1BjOTjM2YctQIvCT7GFzHwmfZPGo5wnrgkid0YQtnAleFSqumZm4az3n2BS+erby5ipJdgrg==}
+
+  harfbuzzjs@0.10.0:
+    resolution: {integrity: sha512-SN8LVwCOzvTq3OPNd0+EAghgXugItz56wst567D1vs7LnnKGWprhi3EG58aVOBwhN8HEbQxL4I9NDWkcXUutRw==}
 
   has-symbols@1.1.0:
     resolution: {integrity: sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ==}
@@ -19410,6 +19416,8 @@ snapshots:
   has-property-descriptors@1.0.2:
     dependencies:
       es-define-property: 1.0.1
+
+  harfbuzzjs@0.10.0: {}
 
   has-symbols@1.1.0: {}
 
