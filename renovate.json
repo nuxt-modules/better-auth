@@ -28,6 +28,11 @@
       "automerge": false
     },
     {
+      "description": "Keep HarfBuzz on 0.x until Nuxt OG Image stops using the legacy hb.wasm, hb.js, and hbjs.js files.",
+      "matchPackageNames": ["harfbuzzjs"],
+      "allowedVersions": "<1.0.0"
+    },
+    {
       "description": "Keep Nuxt, auth, NuxtHub, and database/runtime-sensitive packages manual.",
       "matchPackageNames": [
         "auth",
