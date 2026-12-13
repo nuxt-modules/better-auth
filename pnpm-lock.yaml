@@ -303,8 +303,8 @@ importers:
         specifier: ^21.0.4
         version: 21.0.4
       harfbuzzjs:
-        specifier: 0.10.3
-        version: 0.10.3
+        specifier: 1.6.4
+        version: 1.6.4
       nitropack:
         specifier: 2.14.0
         version: 2.14.0(@libsql/client@0.18.0)(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(acorn@8.19.0)(bare-buffer@3.7.3)(better-sqlite3@13.2.0)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261208.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(oxc-parser@0.160.0)(rolldown@1.5.0)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.0)
@@ -7328,8 +7328,8 @@ packages:
     resolution: {integrity: sha512-tFm+GaLBgo6o0awHnvHaNoraVo27qJ+2tZEtZ+cIa08hXbeitrxAJajLI05hsUy/2/YTKcUjQYzHe5mCcraLBw==}
     engines: {node: '>=20.0.0'}
 
-  harfbuzzjs@0.10.3:
-    resolution: {integrity: sha512-GJnLUrgLMadlMYrBGEXwYEimObbysy3prWT4HyPpFQERvgTU/OZ+ReUlEPOum6w4RBtFXzXiCCmECOr4sz3qwQ==}
+  harfbuzzjs@1.6.4:
+    resolution: {integrity: sha512-T/PyfhVt1gGR2Tkf5KJUj1DQFkVBXHw552lS1iLEEDhV1Lukb3eq1pk2ov85kgbT2YUiZtJBTak9w+M7YgzUEQ==}
 
   has-property-descriptors@1.0.2:
     resolution: {integrity: sha512-55JNKuIW+vq4Ke1BjOTjM2YctQIvCT7GFzHwmfZPGo5wnrgkid0YQtnAleFSqumZm4az3n2BS+erby5ipJdgrg==}
@@ -19413,7 +19413,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  harfbuzzjs@0.10.3: {}
+  harfbuzzjs@1.6.4: {}
 
   has-property-descriptors@1.0.2:
     dependencies:
