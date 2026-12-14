@@ -376,7 +376,7 @@ importers:
         version: 15.1.0(vue@3.5.47(typescript@7.0.2))
       motion-v:
         specifier: ^2.8.0
-        version: 2.14.0(@vueuse/core@15.1.0(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))
+        version: 2.14.1(@vueuse/core@15.1.0(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))
       nuxt:
         specifier: ^4.6.2
         version: 4.7.1(3bb9a50bf7b75aa2da26570855712d5e)
@@ -8176,6 +8176,12 @@ packages:
 
   motion-v@2.14.0:
     resolution: {integrity: sha512-G+5c7+g5Zc0KG+i+iwcQ3fKh3QJNzENOO9eUGF2ipEk3l5dfhjrQwcAI7V0P2Krj1EaGigjLsirkxO6wLZc/rA==}
+    peerDependencies:
+      '@vueuse/core': '>=10.0.0'
+      vue: '>=3.0.0'
+
+  motion-v@2.14.1:
+    resolution: {integrity: sha512-qyVHvqCLvKJLD1cu4HI1vGH1zdXXJFbHNt2vb6GxTBAJ3Ejg9z1ENaXRHQuVlkQcfqJuwgy3NsbrC02AjSdwmA==}
     peerDependencies:
       '@vueuse/core': '>=10.0.0'
       vue: '>=3.0.0'
@@ -20624,7 +20630,7 @@ snapshots:
       - react-dom
       - remix
 
-  motion-v@2.14.0(@vueuse/core@15.1.0(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2)):
+  motion-v@2.14.1(@vueuse/core@15.1.0(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2)):
     dependencies:
       '@vueuse/core': 15.1.0(vue@3.5.47(typescript@7.0.2))
       framer-motion: 15.0.2
