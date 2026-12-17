@@ -10,6 +10,12 @@
   },
   "packageRules": [
     {
+      "description": "Wait for pnpm's minimum release age before opening NuxtHub core updates.",
+      "matchPackageNames": ["@nuxthub/core"],
+      "minimumReleaseAge": "1 day",
+      "internalChecksFilter": "strict"
+    },
+    {
       "description": "Automerge low-risk dev dependency updates once required checks pass.",
       "matchDepTypes": ["devDependencies"],
       "matchUpdateTypes": ["patch", "minor"],
