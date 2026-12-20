@@ -279,11 +279,11 @@ importers:
         specifier: ^2.5.1
         version: 2.6.0(@vue/compiler-dom@3.5.48)(@vue/server-renderer@3.5.48)(vue@3.5.48(typescript@7.1.2))
       auth:
-        specifier: 1.7.30
-        version: 1.7.30(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(giget@3.3.1)(jose@6.2.18)(kysely@0.29.9)(magicast@0.5.5)(nanostores@1.5.5)(supports-color@10.2.2)(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
+        specifier: 1.7.31
+        version: 1.7.31(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(giget@3.3.1)(jose@6.2.18)(kysely@0.29.9)(magicast@0.5.5)(nanostores@1.5.5)(supports-color@10.2.2)(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
       better-auth:
-        specifier: 1.7.30
-        version: 1.7.30(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
+        specifier: 1.7.31
+        version: 1.7.31(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
       better-call:
         specifier: 1.4.9
         version: 1.4.9(zod@4.6.7)
@@ -388,7 +388,7 @@ importers:
         version: 5.2.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(nuxt@4.7.1(4bda402770612366e059a7e3853c5581))(oxc-parser@0.155.0)(rolldown@1.5.0)(unplugin@3.7.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))(zod@4.6.7)
       satori:
         specifier: ^0.67.0
-        version: 0.67.0
+        version: 0.67.1
     devDependencies:
       '@iconify-json/solar':
         specifier: ^1.2.13
@@ -401,7 +401,7 @@ importers:
         version: 15.1.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(nuxt@4.7.1(4bda402770612366e059a7e3853c5581))(oxc-parser@0.155.0)(rolldown@1.5.0)(unplugin@3.7.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
       docus:
         specifier: ^5.15.0
-        version: 5.15.1(549e92635fa171d18263455e1d0649c0)
+        version: 5.15.1(d6cb3867c438a94426d55a0dc1cc841e)
       wrangler:
         specifier: 4.176.0
         version: 4.176.0(@types/node@26.6.11)(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))
@@ -409,8 +409,8 @@ importers:
   playground:
     dependencies:
       '@better-auth/passkey':
-        specifier: 1.7.30
-        version: 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-auth@1.7.30(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2)))(better-call@1.4.9(zod@4.6.7))(nanostores@1.5.5)
+        specifier: 1.7.31
+        version: 1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.31(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2)))(better-call@1.4.9(zod@4.6.7))(nanostores@1.5.5)
       '@nuxt/ui':
         specifier: ^4.12.0
         version: 4.13.3(a6c02d55b85998d77257eb62101de048)
@@ -421,8 +421,8 @@ importers:
         specifier: ^10.6.0
         version: 10.8.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(jiti@2.7.0)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@7.1.2)(vue@3.5.48(typescript@7.1.2)))(rolldown@1.5.0)(rollup@4.68.9)(supports-color@10.2.2)(vite@8.4.0)(vue@3.5.48(typescript@7.1.2))
       better-auth:
-        specifier: 1.7.30
-        version: 1.7.30(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
+        specifier: 1.7.31
+        version: 1.7.31(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
       nuxt:
         specifier: ^4.6.2
         version: 4.7.1(f42150dc39d8c103a755fd023ee068ca)
@@ -430,15 +430,15 @@ importers:
         specifier: ^0.4.10
         version: 0.4.10(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.159.0)(rolldown@1.5.0)(unplugin@3.7.0(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
       resend:
-        specifier: 6.48.0
-        version: 6.48.0
+        specifier: 6.50.0
+        version: 6.50.0
     devDependencies:
       '@libsql/client':
         specifier: ^0.18.0
         version: 0.18.0
       auth:
-        specifier: 1.7.30
-        version: 1.7.30(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(giget@3.3.1)(jose@6.2.18)(kysely@0.29.9)(magicast@0.5.5)(nanostores@1.5.5)(supports-color@10.2.2)(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
+        specifier: 1.7.31
+        version: 1.7.31(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(giget@3.3.1)(jose@6.2.18)(kysely@0.29.9)(magicast@0.5.5)(nanostores@1.5.5)(supports-color@10.2.2)(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
       drizzle-kit:
         specifier: ^0.31.11
         version: 0.31.11
@@ -745,8 +745,8 @@ packages:
     resolution: {integrity: sha512-eBREGwDHRPHtdsg44t071GE2KRDEuJrf0J2uT5/qvJPB2+pfPZOKlx93dMZOFkE7QW5G0JWoczySD7a01Jf0iw==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@better-auth/core@1.7.30':
-    resolution: {integrity: sha512-Pt9k3Ovf23BTkBIJWmcC0DQtnE+5tkL6Tw5mIRCBQcd3qEos+Bfac23FYYlRM+vN3h8T3Fk6vuAuUGdInPNV/w==}
+  '@better-auth/core@1.7.31':
+    resolution: {integrity: sha512-CaviFqhCgLB4gBqxFMwE41nxh1AULmtCaddDyZsppAGMm0NDYiLVIQNoLpN80X8qO9CfXheEZth4t1PCX0LAVg==}
     peerDependencies:
       '@better-auth/utils': ^0.4.2 || ^0.5.0
       '@better-fetch/fetch': 1.3.3
@@ -759,56 +759,56 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@better-auth/drizzle-adapter@1.7.30':
-    resolution: {integrity: sha512-aj59o3KfdnzlgFpoCEg0cgLTCqxq0o5i9YGhjMb4d9csvCCxmIzO/4KA22d+qYtk4bFraFE4nscRQg1pcKbtWA==}
+  '@better-auth/drizzle-adapter@1.7.31':
+    resolution: {integrity: sha512-UyqcnIVP2lFqMxKsCJBjs0KWYiVhXu7pF6iYBHdVgn2r5ID9CizpOhf5IciMncph+rGkLrl/w33wNPWiLaSxwg==}
     peerDependencies:
-      '@better-auth/core': ^1.7.30
+      '@better-auth/core': ^1.7.31
       '@better-auth/utils': ^0.4.2 || ^0.5.0
       drizzle-orm: ^0.45.2 || >=1.0.0-rc.1 <2.0.0
     peerDependenciesMeta:
       drizzle-orm:
         optional: true
 
-  '@better-auth/kysely-adapter@1.7.30':
-    resolution: {integrity: sha512-Nu/wJ0cWyzm6XNwlEJnyS8JkabwDGz5QAdXsxYcN3pUWZYYSLYI5pmeVpn32DS+0NTieachiaHYHNTQk9SjaMA==}
+  '@better-auth/kysely-adapter@1.7.31':
+    resolution: {integrity: sha512-n4W1oA5781PsQ4bIn2GFDENYDRUVIG4J31NGiQzYUvsWRhoobFXyJD6y1/KcIi0GYPp+9DTSfYJATavTawgATw==}
     peerDependencies:
-      '@better-auth/core': ^1.7.30
+      '@better-auth/core': ^1.7.31
       '@better-auth/utils': ^0.4.2 || ^0.5.0
       kysely: ^0.28.17 || ^0.29.0
     peerDependenciesMeta:
       kysely:
         optional: true
 
-  '@better-auth/memory-adapter@1.7.30':
-    resolution: {integrity: sha512-0I1KKw0nISSo0W8lwMPdZf8dv13vQ1AKlwpwoB+1L6UOBG5YjXjD1blePFNB9KGYDQ+FqS1Xt9xHIG5QtrbcUg==}
+  '@better-auth/memory-adapter@1.7.31':
+    resolution: {integrity: sha512-G21P3oW3WPKsPnA+gMWWWuRTUYPuq/gG6R2/ih24I0dJuXQ3Gy6MRG5N4owez2zEMXcHPBuFo8Ci9Ij8ltwgKA==}
     peerDependencies:
-      '@better-auth/core': ^1.7.30
+      '@better-auth/core': ^1.7.31
       '@better-auth/utils': ^0.4.2 || ^0.5.0
 
-  '@better-auth/mongo-adapter@1.7.30':
-    resolution: {integrity: sha512-ShSBIT0PtmjMql4HWtGB/QhwE16eF9fRb3bqXz7gCf5nHIh1Qd5Vq+NotMiHWP7m8Mdqy67ftUHcw2bi69MQ6w==}
+  '@better-auth/mongo-adapter@1.7.31':
+    resolution: {integrity: sha512-n+/2quaeF/4Y6Zl9ydxnZ9IShBafnZxjYJ+FJTvd6IF6L8ZWB7NJoomc5gjdglYqunNEjRoKScPSyCZ4DJLlwg==}
     peerDependencies:
-      '@better-auth/core': ^1.7.30
+      '@better-auth/core': ^1.7.31
       '@better-auth/utils': ^0.4.2 || ^0.5.0
       mongodb: ^6.0.0 || ^7.0.0
     peerDependenciesMeta:
       mongodb:
         optional: true
 
-  '@better-auth/passkey@1.7.30':
-    resolution: {integrity: sha512-5xdxpHHR8FEA5jMMQ03dHaLCcxPYWlS9UsxxYHyUJwjN7ux/VYnULY4F6cw1b0ibyEGH5YuOkB+/z6T8XLN/4Q==}
+  '@better-auth/passkey@1.7.31':
+    resolution: {integrity: sha512-zasTNajTxMCXpCwZeL3ERsxtZEBD/KvgZ6KkjwCQS3cXi8vIObVndySxYtiT89El6U3LLLm4YAeNJdPC6IlddA==}
     peerDependencies:
-      '@better-auth/core': ^1.7.30
+      '@better-auth/core': ^1.7.31
       '@better-auth/utils': ^0.4.2 || ^0.5.0
       '@better-fetch/fetch': 1.3.3
-      better-auth: ^1.7.30
+      better-auth: ^1.7.31
       better-call: 1.4.9
       nanostores: ^1.0.1
 
-  '@better-auth/prisma-adapter@1.7.30':
-    resolution: {integrity: sha512-PwdWdJrhe51dH5SX1h0LvLVMao9IXEfeXhGGCGmEk9cOTC9wCUT/N16xditxFDSnehkFIJoeyoy3dj3HFu2FwQ==}
+  '@better-auth/prisma-adapter@1.7.31':
+    resolution: {integrity: sha512-1t5hg4R6ALmtk905vUSdW/L/scPONvFDpZ+Cq5TEIhNu3U/FGlhfD5TSOdD+IoYuRr9pSr7FgEKbllLbg/q3OQ==}
     peerDependencies:
-      '@better-auth/core': ^1.7.30
+      '@better-auth/core': ^1.7.31
       '@better-auth/utils': ^0.4.2 || ^0.5.0
       '@prisma/client': ^5.0.0 || ^6.0.0 || ^7.0.0
       prisma: ^5.0.0 || ^6.0.0 || ^7.0.0
@@ -818,15 +818,18 @@ packages:
       prisma:
         optional: true
 
-  '@better-auth/telemetry@1.7.30':
-    resolution: {integrity: sha512-lTHM9/lDjzJ8qXgYH6TxcrPJ0yPKOZuQxFwNjTt7aaKi6iv4yP7szc/tHycswieg+ePhiSjBkqmzJLI5QbGllA==}
+  '@better-auth/telemetry@1.7.31':
+    resolution: {integrity: sha512-FF3sZjJpBwfU7WQTHpfuvFLALz1Z3H6jvH+heqkwXWQQ8EoLDxJ6Xcw1hyeOkQ4skhvTfqWAMq34CZOQqG0WRQ==}
     peerDependencies:
-      '@better-auth/core': ^1.7.30
+      '@better-auth/core': ^1.7.31
       '@better-auth/utils': ^0.4.2 || ^0.5.0
       '@better-fetch/fetch': 1.3.3
 
   '@better-auth/utils@0.5.2':
     resolution: {integrity: sha512-EGmQ2H+kKxmGoCZdRJTwQXQfTxN7N8x+ILYxRv42EscBNtHIyvSTRzeB/8GNfq26O3AK0ypqGhLc2cVQAyw7og==}
+
+  '@better-auth/utils@0.5.3':
+    resolution: {integrity: sha512-UnfEmnnjA7guhVS3Z4R4y1yOA1AZPoST/4W/BVTSQK3cEjnnmh7QEStC7cGMkV2J3jRS1EoyfnnohzatpC/nTw==}
 
   '@better-fetch/fetch@1.3.3':
     resolution: {integrity: sha512-U6SlDt/GUWtK2JAxS/NhdoYTEim+EL1G5byz2TUj83KjLZBUpYzb5SmX0aXaCnbGkAjFKnV/o/0+cyXMbEcqqg==}
@@ -5797,8 +5800,8 @@ packages:
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
 
-  auth@1.7.30:
-    resolution: {integrity: sha512-hZY+OCICoOtAABPPf+QVA2VYLKRXnWI1BN3BGTO/K1/7tb137jaE279/oyt0TUO9Cw19Xp+d0Y8Jn2KcOOS7JQ==}
+  auth@1.7.31:
+    resolution: {integrity: sha512-lRbbfJyUaKujdpahXIYOcf7bZDOfJB60NshhqYyPUHsN3nuoDc2Q1z3ycLmDPL1+HXT719aCLhkaaYfM9vF3DA==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -5884,8 +5887,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  better-auth@1.7.30:
-    resolution: {integrity: sha512-bUt7ZTJzSMkfWRclG1BQavhI4JQnPyucsnL35e27se8n6hUcr7j08oZ7bO4jiT7A58D/4iQLF0d4+u2i/0ifeA==}
+  better-auth@1.7.31:
+    resolution: {integrity: sha512-TfrkmNSNjK+EqOr3yyul66CpYbuNo9mjQdjcZLkbwKugdgWQTX8v39QOpSrL/awmMGgFJ5K8P+qPZumqv8qR6g==}
     peerDependencies:
       '@lynx-js/react': '*'
       '@prisma/client': ^5.0.0 || ^6.0.0 || ^7.0.0
@@ -8985,8 +8988,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  resend@6.48.0:
-    resolution: {integrity: sha512-NZoh1pO/lAPN47CgHttY3WsbdlOQ16lmyPeuoRjjXKqQNFd+S48mYvnDBtW/bmGEli9ny0aKTzOHMILxfJxh1Q==}
+  resend@6.50.0:
+    resolution: {integrity: sha512-OU2ya9CVdbvWgZ4LkdI7B+joIsRp1CtS/auMSPxiDp05yQJrHH+f3IjkFIILc4DKaztrA/XMbS9dKYbC2kc1iw==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -9136,8 +9139,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  satori@0.67.0:
-    resolution: {integrity: sha512-Yf+HnHgxbBdqpGPYoNNTfMGRX+ql4yGWHH04JB+aRZXRLdIq1pAzp08RrTiR0jthAvBjWSt+e2S8xfeXo05HAw==}
+  satori@0.67.1:
+    resolution: {integrity: sha512-i3DW4mMm7dBmHpMQHVztnhrrXZ5uBJVYToOJitUHHgCM1G3MMRVCb9FMvlX2H66TrhuBTOa7ETk7aHmpCokMLQ==}
     engines: {node: '>=16'}
 
   scslre@0.3.0:
@@ -10808,9 +10811,9 @@ snapshots:
       '@babel/helper-string-parser': 8.1.3
       '@babel/helper-validator-identifier': 8.0.6
 
-  '@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)':
+  '@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)':
     dependencies:
-      '@better-auth/utils': 0.5.2
+      '@better-auth/utils': 0.5.3
       '@better-fetch/fetch': 1.3.3
       '@standard-schema/spec': 1.1.0
       better-call: 1.4.9(zod@4.6.7)
@@ -10819,54 +10822,58 @@ snapshots:
       nanostores: 1.5.5
       zod: 4.6.7
 
-  '@better-auth/drizzle-adapter@1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))':
+  '@better-auth/drizzle-adapter@1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))':
     dependencies:
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/utils': 0.5.3
     optionalDependencies:
       drizzle-orm: 0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0)
 
-  '@better-auth/kysely-adapter@1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(kysely@0.29.9)':
+  '@better-auth/kysely-adapter@1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(kysely@0.29.9)':
     dependencies:
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/utils': 0.5.3
     optionalDependencies:
       kysely: 0.29.9
 
-  '@better-auth/memory-adapter@1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)':
+  '@better-auth/memory-adapter@1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)':
     dependencies:
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/utils': 0.5.3
 
-  '@better-auth/mongo-adapter@1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)':
+  '@better-auth/mongo-adapter@1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)':
     dependencies:
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/utils': 0.5.3
 
-  '@better-auth/passkey@1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-auth@1.7.30(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2)))(better-call@1.4.9(zod@4.6.7))(nanostores@1.5.5)':
+  '@better-auth/passkey@1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.31(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2)))(better-call@1.4.9(zod@4.6.7))(nanostores@1.5.5)':
     dependencies:
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/utils': 0.5.3
       '@better-fetch/fetch': 1.3.3
       '@simplewebauthn/browser': 13.3.0
       '@simplewebauthn/server': 13.3.3
-      better-auth: 1.7.30(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
+      better-auth: 1.7.31(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
       better-call: 1.4.9(zod@4.6.7)
       nanostores: 1.5.5
       zod: 4.6.7
 
-  '@better-auth/prisma-adapter@1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)':
+  '@better-auth/prisma-adapter@1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)':
     dependencies:
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/utils': 0.5.3
 
-  '@better-auth/telemetry@1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)':
+  '@better-auth/telemetry@1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)':
     dependencies:
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/utils': 0.5.3
       '@better-fetch/fetch': 1.3.3
 
   '@better-auth/utils@0.5.2':
+    dependencies:
+      '@noble/hashes': 2.4.0
+
+  '@better-auth/utils@0.5.3':
     dependencies:
       '@noble/hashes': 2.4.0
 
@@ -17666,17 +17673,17 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  auth@1.7.30(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(giget@3.3.1)(jose@6.2.18)(kysely@0.29.9)(magicast@0.5.5)(nanostores@1.5.5)(supports-color@10.2.2)(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2)):
+  auth@1.7.31(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(giget@3.3.1)(jose@6.2.18)(kysely@0.29.9)(magicast@0.5.5)(nanostores@1.5.5)(supports-color@10.2.2)(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2)):
     dependencies:
       '@babel/core': 7.29.16(supports-color@10.2.2)
       '@babel/preset-react': 7.29.7(@babel/core@7.29.16(supports-color@10.2.2))(supports-color@10.2.2)
       '@babel/preset-typescript': 7.29.16(@babel/core@7.29.16(supports-color@10.2.2))(supports-color@10.2.2)
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/telemetry': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/telemetry': 1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)
+      '@better-auth/utils': 0.5.3
       '@clack/prompts': 1.9.0
       '@mrleebo/prisma-ast': 0.16.0
-      better-auth: 1.7.30(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
+      better-auth: 1.7.31(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))
       c12: 4.0.0-rc.4(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magicast@0.5.5)
       chalk: 5.6.2
       commander: 15.1.0
@@ -17783,16 +17790,16 @@ snapshots:
 
   baseline-browser-mapping@2.11.40: {}
 
-  better-auth@1.7.30(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2)):
+  better-auth@1.7.31(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))(vitest@5.1.2(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(happy-dom@21.0.4)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2)):
     dependencies:
-      '@better-auth/core': 1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/drizzle-adapter': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))
-      '@better-auth/kysely-adapter': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(kysely@0.29.9)
-      '@better-auth/memory-adapter': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)
-      '@better-auth/mongo-adapter': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)
-      '@better-auth/prisma-adapter': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)
-      '@better-auth/telemetry': 1.7.30(@better-auth/core@1.7.30(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.2)(@better-fetch/fetch@1.3.3)
-      '@better-auth/utils': 0.5.2
+      '@better-auth/core': 1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5)
+      '@better-auth/drizzle-adapter': 1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261216.1)(@libsql/client@0.18.0)(@types/better-sqlite3@9.6.0)(better-sqlite3@13.2.0)(kysely@0.29.9)(postgres@4.3.0))
+      '@better-auth/kysely-adapter': 1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(kysely@0.29.9)
+      '@better-auth/memory-adapter': 1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)
+      '@better-auth/mongo-adapter': 1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)
+      '@better-auth/prisma-adapter': 1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)
+      '@better-auth/telemetry': 1.7.31(@better-auth/core@1.7.31(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.9(zod@4.6.7))(jose@6.2.18)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)
+      '@better-auth/utils': 0.5.3
       '@better-fetch/fetch': 1.3.3
       '@noble/ciphers': 2.4.0
       '@noble/hashes': 2.4.0
@@ -18244,7 +18251,7 @@ snapshots:
 
   diff3@0.0.3: {}
 
-  docus@5.15.1(549e92635fa171d18263455e1d0649c0):
+  docus@5.15.1(d6cb3867c438a94426d55a0dc1cc841e):
     dependencies:
       '@ai-sdk/gateway': 4.0.157(zod@4.6.7)
       '@ai-sdk/mcp': 2.0.106(zod@4.6.7)
@@ -18274,7 +18281,7 @@ snapshots:
       nuxt: 4.7.1(4bda402770612366e059a7e3853c5581)
       nuxt-agent-discovery: 0.8.3(2c6ee2b449745cd4631af811c1a65958)
       nuxt-llms: 0.3.2(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.155.0)(rolldown@1.5.0)(unplugin@3.7.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))
-      nuxt-og-image: 7.2.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(@takumi-rs/core@2.22.1(csstype@3.2.4))(@types/node@26.6.11)(@unhead/vue@3.5.4(@oxc-project/types@0.160.0)(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.155.0)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0)(vue@3.5.48(typescript@7.1.2)))(@vitejs/devtools@0.8.3)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(fontless@1.4.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.34)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(giget@3.3.1)(jiti@2.7.0)(mlly@1.8.2)(nuxt@4.7.1(4bda402770612366e059a7e3853c5581))(playwright-core@1.66.1)(rolldown@1.5.0)(rollup@4.68.9)(satori@0.67.0)(sharp@0.35.6(@types/node@26.6.11))(tailwindcss@4.3.5)(unifont@1.0.3)(unstorage@1.17.6(db0@0.4.2))(vite@8.4.0)(vue@3.5.48(typescript@7.1.2))(zod@4.6.7)
+      nuxt-og-image: 7.2.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(@takumi-rs/core@2.22.1(csstype@3.2.4))(@types/node@26.6.11)(@unhead/vue@3.5.4(@oxc-project/types@0.160.0)(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.155.0)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0)(vue@3.5.48(typescript@7.1.2)))(@vitejs/devtools@0.8.3)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(fontless@1.4.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.34)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(giget@3.3.1)(jiti@2.7.0)(mlly@1.8.2)(nuxt@4.7.1(4bda402770612366e059a7e3853c5581))(playwright-core@1.66.1)(rolldown@1.5.0)(rollup@4.68.9)(satori@0.67.1)(sharp@0.35.6(@types/node@26.6.11))(tailwindcss@4.3.5)(unifont@1.0.3)(unstorage@1.17.6(db0@0.4.2))(vite@8.4.0)(vue@3.5.48(typescript@7.1.2))(zod@4.6.7)
       nuxt-schema-org: 7.1.2(@nuxt/schema@4.7.1)(@unhead/vue@3.5.4(@oxc-project/types@0.160.0)(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.155.0)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0)(vue@3.5.48(typescript@7.1.2)))(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(nuxt@4.7.1(4bda402770612366e059a7e3853c5581))(oxc-parser@0.155.0)(rolldown@1.5.0)(unhead@3.5.4(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(unplugin@3.7.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(vue@3.5.48(typescript@7.1.2))(zod@4.6.7)
       pathe: 2.0.3
       pkg-types: 2.4.0
@@ -21233,7 +21240,7 @@ snapshots:
       - rolldown
       - unplugin
 
-  nuxt-og-image@7.2.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(@takumi-rs/core@2.22.1(csstype@3.2.4))(@types/node@26.6.11)(@unhead/vue@3.5.4(@oxc-project/types@0.160.0)(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.155.0)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0)(vue@3.5.48(typescript@7.1.2)))(@vitejs/devtools@0.8.3)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(fontless@1.4.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.34)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(giget@3.3.1)(jiti@2.7.0)(mlly@1.8.2)(nuxt@4.7.1(4bda402770612366e059a7e3853c5581))(playwright-core@1.66.1)(rolldown@1.5.0)(rollup@4.68.9)(satori@0.67.0)(sharp@0.35.6(@types/node@26.6.11))(tailwindcss@4.3.5)(unifont@1.0.3)(unstorage@1.17.6(db0@0.4.2))(vite@8.4.0)(vue@3.5.48(typescript@7.1.2))(zod@4.6.7):
+  nuxt-og-image@7.2.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(@takumi-rs/core@2.22.1(csstype@3.2.4))(@types/node@26.6.11)(@unhead/vue@3.5.4(@oxc-project/types@0.160.0)(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(lightningcss@1.33.0)(oxc-parser@0.155.0)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0)(vue@3.5.48(typescript@7.1.2)))(@vitejs/devtools@0.8.3)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(fontless@1.4.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.34)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))(giget@3.3.1)(jiti@2.7.0)(mlly@1.8.2)(nuxt@4.7.1(4bda402770612366e059a7e3853c5581))(playwright-core@1.66.1)(rolldown@1.5.0)(rollup@4.68.9)(satori@0.67.1)(sharp@0.35.6(@types/node@26.6.11))(tailwindcss@4.3.5)(unifont@1.0.3)(unstorage@1.17.6(db0@0.4.2))(vite@8.4.0)(vue@3.5.48(typescript@7.1.2))(zod@4.6.7):
     dependencies:
       '@clack/prompts': 1.9.0
       '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.155.0)(rolldown@1.5.0)(unplugin@3.7.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0))
@@ -21271,7 +21278,7 @@ snapshots:
       '@takumi-rs/core': 2.22.1(csstype@3.2.4)
       fontless: 1.4.0(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(devframe@1.4.0)(esbuild@0.28.2)(jiti@2.7.0)(lightningcss@1.33.0)(postcss@8.5.34)(rolldown@1.5.0)(rollup@4.68.9)(vite@8.4.0)
       playwright-core: 1.66.1
-      satori: 0.67.0
+      satori: 0.67.1
       sharp: 0.35.6(@types/node@26.6.11)
       tailwindcss: 4.3.5
       unifont: 1.0.3
@@ -22723,7 +22730,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  resend@6.48.0:
+  resend@6.50.0:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
@@ -22938,7 +22945,7 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  satori@0.67.0:
+  satori@0.67.1:
     dependencies:
       '@shuding/opentype.js': 1.4.0-beta.0
       css-background-parser: 0.1.0
