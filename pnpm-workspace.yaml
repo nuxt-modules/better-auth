@@ -618,6 +618,10 @@ minimumReleaseAgeExclude:
   - '@vue/language-core@3.4.4'
   - vue-tsc@3.4.4
   - wrangler@4.175.0
+  # Allow the Wrangler 4.176.2 update and its Cloudflare dependencies.
+  - '@cloudflare/workers-utils@0.67.1'
+  - miniflare@5.20261217.1
+  - wrangler@4.176.2
 
 packages:
   - .
