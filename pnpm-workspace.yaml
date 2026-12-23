@@ -623,6 +623,10 @@ minimumReleaseAgeExclude:
   - '@cloudflare/workers-utils@0.67.1'
   - miniflare@5.20261217.1
   - wrangler@4.176.2
+  # Allow the Nuxt DevTools 4.4.0 and Wrangler 4.177.0 updates.
+  - '@nuxt/devtools@4.4.0'
+  - '@nuxt/devtools-assets@4.4.0'
+  - wrangler@4.177.0
 
 packages:
   - .
