@@ -10,8 +10,8 @@
   },
   "packageRules": [
     {
-      "description": "Wait for pnpm's minimum release age before opening NuxtHub core or h3 updates.",
-      "matchPackageNames": ["@nuxthub/core", "h3"],
+      "description": "Wait for pnpm's minimum release age before opening NuxtHub core, h3, or Resend updates.",
+      "matchPackageNames": ["@nuxthub/core", "h3", "resend"],
       "minimumReleaseAge": "1 day",
       "internalChecksFilter": "strict"
     },
