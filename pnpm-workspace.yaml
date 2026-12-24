@@ -437,6 +437,17 @@ minimumReleaseAgeExclude:
   - '@better-auth/telemetry@1.7.30'
   - auth@1.7.30
   - better-auth@1.7.30
+  # Allow the Better Auth 1.7.32 monorepo update.
+  - '@better-auth/core@1.7.32'
+  - '@better-auth/drizzle-adapter@1.7.32'
+  - '@better-auth/kysely-adapter@1.7.32'
+  - '@better-auth/memory-adapter@1.7.32'
+  - '@better-auth/mongo-adapter@1.7.32'
+  - '@better-auth/passkey@1.7.32'
+  - '@better-auth/prisma-adapter@1.7.32'
+  - '@better-auth/telemetry@1.7.32'
+  - auth@1.7.32
+  - better-auth@1.7.32
 
   # Allow the pkg-pr-new 0.0.94 and Wrangler 4.163.0 dev dependency updates.
   - pkg-pr-new@0.0.94
