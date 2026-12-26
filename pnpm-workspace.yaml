@@ -660,6 +660,10 @@ minimumReleaseAgeExclude:
   - '@rolldown/binding-wasm32-wasi@1.6.0'
   - '@rolldown/binding-win32-arm64-msvc@1.6.0'
   - '@rolldown/binding-win32-x64-msvc@1.6.0'
+  # Allow the tsdown and vue-tsc patch updates.
+  - tsdown@0.23.13
+  - '@vue/language-core@3.4.5'
+  - vue-tsc@3.4.5
 
 packages:
   - .
