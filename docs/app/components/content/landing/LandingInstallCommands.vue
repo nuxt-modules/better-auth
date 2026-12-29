@@ -55,22 +55,19 @@ const commandWidth = ref<number | null>(null)
 const selectedPackageManager = computed(() =>
   isMobile.value
     ? packageManagers[0]
-    : packageManagers.find(manager => manager.value === activePackageManager.value) ?? packageManagers[0],
-)
+    : packageManagers.find(manager => manager.value === activePackageManager.value) ?? packageManagers[0])
 
 const skillsUrl = computed(() => new URL(appBaseURL, requestUrl.origin).toString())
 const skillsCommand = computed(() => `npx skills add ${skillsUrl.value}`)
 const activeCommand = computed(() =>
   activeCommandTab.value === 'agents'
     ? skillsCommand.value
-    : selectedPackageManager.value.command,
-)
+    : selectedPackageManager.value.command)
 const activeCopyKey = computed(() => activeCommandTab.value === 'agents' ? 'skills' : 'command')
 const copyLabel = computed(() =>
   copied.value === activeCopyKey.value
     ? activeCommandTab.value === 'agents' ? 'Copied skills command' : 'Copied command'
-    : activeCommandTab.value === 'agents' ? 'Copy skills command' : 'Copy command',
-)
+    : activeCommandTab.value === 'agents' ? 'Copy skills command' : 'Copy command')
 
 async function copyValue(value: string, key: string) {
   copied.value = key
