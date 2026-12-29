@@ -58,7 +58,7 @@ jobs:
           cache: pnpm
 
       - run: pnpm install
-      - run: pnpm exec playwright-core install --with-deps chromium
+      - run: pnpm exec playwright-core install --with-deps --only-shell chromium
       - run: pnpm test
       - run: pnpm test:runtime
 
