@@ -31,8 +31,7 @@ const accordionItems = computed(() =>
     isNew: section.isNew,
     defaultOpen: isSectionActive(index),
     slot: `item-${index}` as const,
-  })),
-)
+  })))
 </script>
 
 <template>

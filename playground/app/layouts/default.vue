@@ -5,8 +5,7 @@ const { t } = useI18n()
 const { signOutPending, signOut } = usePlaygroundSignOut()
 
 const availableLocales = computed(() =>
-  (locales.value as Array<{ code: string, name: string }>).map(l => ({ label: l.name, value: l.code })),
-)
+  (locales.value as Array<{ code: string, name: string }>).map(l => ({ label: l.name, value: l.code })))
 </script>
 
 <template>
