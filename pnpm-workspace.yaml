@@ -653,9 +653,12 @@ minimumReleaseAgeExclude:
   - '@cloudflare/workers-utils@0.67.1'
   - miniflare@5.20261217.1
   - wrangler@4.176.2
-  # Allow the Nuxt DevTools 4.4.0 and Wrangler 4.177.0 updates.
+  # Allow the Nuxt DevTools 4.4.0, 4.4.1 and Wrangler 4.177.0 updates.
   - '@nuxt/devtools@4.4.0'
   - '@nuxt/devtools-assets@4.4.0'
+  - '@nuxt/devtools@4.4.1'
+  - '@nuxt/devtools-assets@4.4.1'
+  - '@nuxt/devtools-kit@4.4.1'
   - wrangler@4.177.0
   # Allow tsdown 0.23.12 and its Rolldown dependencies.
   - tsdown@0.23.12
