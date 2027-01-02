@@ -680,6 +680,13 @@ minimumReleaseAgeExclude:
   - tsdown@0.23.13
   - '@vue/language-core@3.4.5'
   - vue-tsc@3.4.5
+  # Allow vue-tsc 3.4.6 and its language tooling dependencies.
+  - '@volar/language-core@2.5.0-alpha.4'
+  - '@volar/language-service@2.5.0-alpha.4'
+  - '@volar/source-map@2.5.0-alpha.4'
+  - '@volar/typescript@2.5.0-alpha.4'
+  - '@vue/language-core@3.4.6'
+  - vue-tsc@3.4.6
 
 packages:
   - .
